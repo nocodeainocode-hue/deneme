@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumara Son Ver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kumara Son Ver</h1>
+        <p>Kumarı bırakma yolculuğunuzda size destek olacak basit bir araç.</p>
+
+        <div class="input-section">
+            <label for="last-gamble-date">Son Kumar Oynadığınız Tarih:</label>
+            <input type="datetime-local" id="last-gamble-date">
+
+            <label for="money-spent">Günde Ortalama Harcanan Miktar (₺):</label>
+            <input type="number" id="money-spent" placeholder="Örn: 50">
+
+            <button id="save-button">Kaydet ve Başlat</button>
+        </div>
+
+        <div class="output-section">
+            <h2>Geçen Süre:</h2>
+            <div id="time-counter" class="counter">
+                <span id="days">0</span> gün
+                <span id="hours">0</span> saat
+                <span id="minutes">0</span> dakika
+                <span id="seconds">0</span> saniye
+            </div>
+
+            <h2>Tasarruf Edilen Miktar:</h2>
+            <div id="money-saved" class="counter">
+                <span id="saved-amount">0</span> ₺
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
